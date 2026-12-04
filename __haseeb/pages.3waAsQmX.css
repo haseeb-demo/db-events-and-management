@@ -1,0 +1,1 @@
+@keyframes bounce-slow{0%,to{animation-timing-function:cubic-bezier(.8,0,1,1);transform:translateY(-5%)}50%{animation-timing-function:cubic-bezier(0,0,.2,1);transform:translateY(0)}}.animate-bounce-slow{animation:3s infinite bounce-slow}:root{--brand:#4f46e5;--brand-dark:#4338ca;--brand-soft:#eef2ff;--brand-ink:#3730a3}

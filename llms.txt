@@ -1,0 +1,9 @@
+# /DB events and management/
+
+Canonical Origin: https://haseeb-demo.github.io/db-events-and-management
+
+## LLM Resources
+
+- [Full Content](https://haseeb-demo.github.io/db-events-and-management/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https://haseeb-demo.github.io/db-events-and-management/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https://haseeb-demo.github.io/db-events-and-management/robots.txt): Crawler rules and permissions.
